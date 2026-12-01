@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Netflix</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@100..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="//cdn.jsdelivr.net/gh/xpressengine/xeicon@2.4.0/xeicon.min.css">
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css">
+
+  <link rel="stylesheet" href="css/basic.css">
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>  
+</head>
+<body class="bg-black text-white">
+  <div id="main" class="container-fluid overflow-x-hidden">
+    <nav class="navbar py-4">
+      <div class="container-lg">
+        <a href="#" class="logo">
+          <img src="img/logo.svg" alt="넷플릭스">
+        </a>
+        
+        <div class="select-wrap d-flex gap-2 position-relative">
+          <button class="select-title btn btn-outline-light"
+            data-bs-toggle="collapse" 
+            data-bs-target=".select-option">
+            <i class="xi-translate"></i>
+            <span class="pe-3">한국어</span>
+            <img src="img/caret-down-fill.svg" alt="">
+          </button>
+          <div class="collapse select-option list-group position-absolute top-100 text-center" style="width: 127px;">
+            <a href="#" class="list-group-item">한국어</a>
+            <a href="#" class="list-group-item">English</a>
+          </div>          
+          <button class="btn btn-danger">로그인</button>
+        </div>
+      </div>
+    </nav>
+    <section class="hero h-75 d-flex flex-column justify-content-center">
+      <div class="hero-box text-center">
+        <h1 class="display-4 fw-bold">영화, 시리즈 등을 무제한으로</h1>
+        <p class="fs-6">7,000원으로 시작하세요. 멤버십은 언제든지 해지 가능합니다.</p>
+        <p class="">시청할 준비가 되셨나요? 멤버십을 등록하거나 재시작하려면 이메일 주소를 입력하세요.</p>
+        <form class="main-input row row-gap-3">
+          <div class="form-floating col-md">
+            <input type="email" class="form-control text-white" id="em" placeholder="abc@abc.com">
+            <label for="em" class="text-white ">이메일주소</label>
+          </div>          
+          <div class="col-md-auto">
+            <button class="btn btn-danger btn-lg px-4">시작하기
+              <i class="xi-angle-right"></i> 
+            </button>
+          </div>          
+        </form>
+      </div>
+    </section>
+    <section class="curve-wrap">
+      <div class="curve"></div>
+    </section>
+  </div> <!-- #main END -->
+
+  <div id="content" class="container-lg">
+    <section class="banner px-4">
+      <div class="position-relative z-1">
+        <div class="row">
+          <figure class="col-sm-auto mb-0">
+            <img src="img/banner.svg" alt="배너아이콘">
+          </figure>
+          <div class="col banner-content rounded-4 p-3">
+            <div class="row pt-4 pt-sm-0">
+              <div class="col-md">
+                <h5 class="fw-bold mb-0">7,000원이면 만날 수 있는 넷플릭스.</h5>
+                <p class="mb-md-0">가장 경제적인 광고형 멤버십을 이용해 보세요.</p>
+              </div>
+              <button class="col-auto btn btn-light me-md-4 ms-3">자세히 알아보기</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="popular py-5 mt-2 px-4">
+      <h4 class="my-3">지금 뜨는 콘텐츠</h4>  
+      <div class="position-relative">        
+        <div class="swiper">
+          <div class="swiper-wrapper">    
+            <article class="swiper-slide">
+              <div class="card rounded-3">
+                <img src="img/pouplar01.webp" alt="" class="card-img-top rounded-3">
+                <div class="card-text">
+                  <span class="num">1</span>
+                </div>
+              </div>
+            </article>
+            <article class="swiper-slide">
+              <div class="card rounded-3">
+                <img src="img/pouplar02.webp" alt="" class="card-img-top rounded-3">
+                <div class="card-text">
+                  <span class="num">2</span>
+                </div>
+              </div>
+            </article>
+            <article class="swiper-slide">
+              <div class="card rounded-3">
+                <img src="img/pouplar03.webp" alt="" class="card-img-top rounded-3">
+                <div class="card-text">
+                  <span class="num">3</span>
+                </div>
+              </div>
+            </article>
+            <article class="swiper-slide">
+              <div class="card rounded-3">
+                <img src="img/pouplar04.webp" alt="" class="card-img-top rounded-3">
+                <div class="card-text">
+                  <span class="num">4</span>
+                </div>
+              </div>
+            </article>
+            <article class="swiper-slide">
+              <div class="card rounded-3">
+                <img src="img/pouplar05.webp" alt="" class="card-img-top rounded-3">
+                <div class="card-text">
+                  <span class="num">5</span>
+                </div>
+              </div>
+            </article>
+            <article class="swiper-slide">
+              <div class="card rounded-3">
+                <img src="img/pouplar06.webp" alt="" class="card-img-top rounded-3">
+                <div class="card-text">
+                  <span class="num">6</span>
+                </div>
+              </div>
+            </article>
+            <article class="swiper-slide">
+              <div class="card rounded-3">
+                <img src="img/pouplar07.webp" alt="" class="card-img-top rounded-3">
+                <div class="card-text">
+                  <span class="num">7</span>
+                </div>
+              </div>
+            </article>
+            <article class="swiper-slide">
+              <div class="card rounded-3">
+                <img src="img/pouplar08.webp" alt="" class="card-img-top rounded-3">
+                <div class="card-text">
+                  <span class="num">8</span>
+                </div>
+              </div>
+            </article>
+            <article class="swiper-slide">
+              <div class="card rounded-3">
+                <img src="img/pouplar09.webp" alt="" class="card-img-top rounded-3">
+                <div class="card-text">
+                  <span class="num">9</span>
+                </div>
+              </div>
+            </article>
+            <article class="swiper-slide">
+              <div class="card rounded-3">
+                <img src="img/pouplar10.webp" alt="" class="card-img-top rounded-3">
+                <div class="card-text">
+                  <span class="num">10</span>
+                </div>
+              </div>
+            </article>
+          </div>          
+        </div>
+        <div class="swiper-button-prev"></div>
+        <div class="swiper-button-next"></div>
+      </div>    
+    </section>
+
+    <section class="join pt-3 px-4">  
+      <h4 class="my-3">가입해야 하는 또 다른 이유</h4> 
+      <div class="row">
+        <article class="p-2 col-lg-6 col-xl-3">
+          <div class="rounded-4 py-4 px-3 position-relative">
+            <h4 class="fw-bold">TV로 즐기세요</h4>
+            <p class="">스마트 TV, PlayStation, Xbox, Chromecast, Apple TV, 블루레이 플레이어 등 다양한 디바이스에서 시청하세요.</p>
+            <img src="img/tv.svg" alt="" class="icon">
+          </div>
+        </article>
+        <article class="p-2 col-lg-6 col-xl-3">
+          <div class="rounded-4 py-4 px-3 position-relative">
+            <h4 class="fw-bold">즐겨 보는 콘텐츠를 저장해 오프라인으로 시청하세요</h4>
+            <p class="opacity-50">간편하게 저장하고 빈틈없이 즐겨보세요.</p>
+            <img src="img/arrow.svg" alt="" class="icon">
+          </div>
+        </article>
+        <article class="p-2 col-lg-6 col-xl-3">
+          <div class="rounded-4 py-4 px-3 position-relative">
+            <h4 class="fw-bold">다양한 디바이스로 시청하세요</h4>
+            <p class="opacity-50">각종 영화와 시리즈를 스마트폰, 태블릿, 노트북, TV에서 무제한으로 스트리밍하세요.</p>
+            <img src="img/streaming.svg" alt="" class="icon">
+          </div>
+        </article>
+        <article class="p-2 col-lg-6 col-xl-3">
+          <div class="rounded-4 py-4 px-3 position-relative">
+            <h4 class="fw-bold">어린이 전용 프로필을 만들어 보세요</h4>
+            <p class="opacity-50">자기만의 공간에서 좋아하는 캐릭터와 즐기는 신나는 모험. 자녀에게 이 특별한 경험을 선물하세요. 넷플릭스 회원이라면 무료입니다.</p>
+            <img src="img/child.svg" alt="" class="icon">
+          </div>
+        </article>
+      </div>    
+    </section>
+
+    <section class="qna pt-5 px-4">   
+      <h4 class="my-3">자주 묻는 질문</h4> 
+      <div class="accordion" id="qna-wrap">
+        <div class="accordion-item mb-2">
+          <h2 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse01" aria-controls="collapse01">
+              넷플릭스에서 어떤 콘텐츠를 시청할 수 있나요?
+            </button>
+          </h2>
+          <div class="accordion-collapse collapse" id="collapse01" data-bs-parent="#qna-wrap">
+            <div class="accordion-body">
+              넷플릭스는 장편 영화, 다큐멘터리, 시리즈, 애니메이션, 각종 상을 수상한 넷플릭스 오리지널 등 수많은 콘텐츠를 확보하고 있습니다. 마음에 드는 콘텐츠를 원하는 시간에 원하는 만큼 시청하실 수 있습니다.
+              <a href="#" class="">넷플릭스 콘텐츠를 한번 살펴보세요.</a>
+            </div>
+          </div>
+        </div>
+        <div class="accordion-item mb-2">
+          <h2 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse02" aria-controls="collapse02">
+              넷플릭스란 무엇인가요?
+            </button>
+          </h2>
+          <div class="accordion-collapse collapse" id="collapse02" data-bs-parent="#qna-wrap">
+            <div class="accordion-body">
+              넷플릭스는 각종 수상 경력에 빛나는 시리즈, 영화, 애니메이션, 다큐멘터리 등 다양한 콘텐츠를 인터넷 연결이 가능한 수천 종의 디바이스에서 시청할 수 있는 스트리밍 서비스입니다. <br><br>저렴한 월 요금으로 원하는 시간에 원하는 만큼 즐길 수 있습니다. 무궁무진한 콘텐츠가 준비되어 있으며 매주 새로운 시리즈와 영화가 제공됩니다.
+              <a href="#">넷플릭스 콘텐츠를 한번 살펴보세요.</a>
+            </div>
+          </div>
+        </div>
+        <div class="accordion-item mb-2">
+          <h2 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse03" aria-controls="collapse03">
+              넷플릭스 요금은 얼마인가요?
+            </button>
+          </h2>
+          <div class="accordion-collapse collapse" id="collapse03" data-bs-parent="#qna-wrap">
+            <div class="accordion-body">             
+              스마트폰, 태블릿, 스마트 TV, 노트북, 스트리밍 디바이스 등 다양한 디바이스에서 월정액 요금 하나로 넷플릭스를 시청하세요. 월 요금은 7,000원부터 17,000원까지 다양합니다.
+            </div>
+          </div>
+        </div>
+        <div class="accordion-item mb-2">
+          <h2 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse04" aria-controls="collapse04">
+              어디에서 시청할 수 있나요?
+            </button>
+          </h2>
+          <div class="accordion-collapse collapse" id="collapse04" data-bs-parent="#qna-wrap">
+            <div class="accordion-body">             
+              언제 어디서나 시청할 수 있습니다. 넷플릭스 계정으로 로그인하면 PC에서 netflix.com을 통해 바로 시청할 수 있으며, 인터넷이 연결되어 있고 넷플릭스 앱을 지원하는 디바이스(스마트 TV, 스마트폰, 태블릿, 스트리밍 미디어 플레이어, 게임 콘솔 등)에서도 언제든지 시청할 수 있습니다.<br><br>iOS 또는 Android용 앱에서는 좋아하는 시리즈를 저장할 수도 있습니다. 저장 기능을 이용해 이동 중이나 인터넷에 연결할 수 없는 곳에서도 시청하세요. 넷플릭스는 어디서든 함께니까요.
+            </div>
+          </div>
+        </div>
+        <div class="accordion-item mb-2">
+          <h2 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse05" aria-controls="collapse05">
+              멤버십을 해지하려면 어떻게 하나요?
+            </button>
+          </h2>
+          <div class="accordion-collapse collapse" id="collapse05" data-bs-parent="#qna-wrap">
+            <div class="accordion-body">             
+              넷플릭스는 부담 없이 간편합니다. 멤버십 해지도 온라인에서 클릭 두 번이면 완료할 수 있습니다. 해지 수수료도 없으니 원할 때 언제든 계정을 시작하거나 종료하세요.
+            </div>
+          </div>
+        </div>
+        <div class="accordion-item mb-2">
+          <h2 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse06" aria-controls="collapse06">
+              아이들이 넷플릭스를 봐도 좋을까요?
+            </button>
+          </h2>
+          <div class="accordion-collapse collapse" id="collapse06" data-bs-parent="#qna-wrap">
+            <div class="accordion-body">             
+              멤버십에 넷플릭스 키즈 환경이 포함되어 있어 자녀가 자기만의 공간에서 가족용 시리즈와 영화를 즐기는 동안 부모가 이를 관리할 수 있습니다.<br><br>키즈 프로필과 더불어 PIN 번호를 이용한 자녀 보호 기능도 있어, 자녀가 시청할 수 있는 콘텐츠의 관람등급을 제한하고 자녀의 시청을 원치 않는 특정 작품을 차단할 수도 있습니다.
+            </div>
+          </div>
+        </div>
+      </div>   
+    </section>
+
+    <section class="mailing py-5 my-2 px-4"> 
+      <p class="text-center">
+        시청할 준비가 되셨나요? 멤버십을 등록하거나 재시작하려면 이메일 주소를 입력하세요.
+      </p>  
+      <form class="main-input row row-gap-3">
+        <div class="form-floating col-md">
+          <input type="email" class="form-control text-white" id="mailing" placeholder="abc@abc.com">
+          <label for="mailing" class="text-white opacity-50">이메일주소</label>
+        </div>          
+        <div class="col-md-auto">
+          <button class="btn btn-danger btn-lg px-4">시작하기
+            <i class="xi-angle-right"></i> 
+          </button>
+        </div>          
+      </form>   
+    </section>    
+  </div> <!-- #content END -->
+
+  <footer class="container-lg my-5 ">
+    <p class="">
+      질문이 있으신가요? 문의 전화: <a href="#">00-308-321-0161 (수신자 부담)</a>
+    </p>
+    <ul class="f-list list-unstyled d-flex flex-column flex-sm-row flex-sm-wrap lh-lg">
+      <li><a href="#">자주 묻는 질문</a></li>
+      <li><a href="#">고객 센터</a></li>
+      <li><a href="#">계정</a></li>
+      <li><a href="#">미디어 센터</a></li>
+      <li><a href="#">투자 정보(IR)</a></li>
+      <li><a href="#">입사 정보</a></li>
+      <li><a href="#">넷플릭스 지원 디바이스</a></li>
+      <li><a href="#">이용 약관</a></li>
+      <li><a href="#">개인정보 처리방침</a></li>
+      <li><a href="#">쿠키 설정</a></li>
+      <li><a href="#">회사 정보</a></li>
+      <li><a href="#">문의하기</a></li>
+      <li><a href="#">속도 테스트</a></li>
+      <li><a href="#">법적 고지</a></li>
+      <li><a href="#">오직 넷플릭스에서</a></li>
+    </ul>
+
+    <div class="select-wrap d-flex gap-2 position-relative my-5">
+      <button class="select-title btn btn-outline-light"
+        data-bs-toggle="collapse" 
+        data-bs-target=".select-option-f">
+        <i class="xi-translate"></i>
+        <span class="pe-3">한국어</span>
+        <img src="img/caret-down-fill.svg" alt="">
+      </button>
+      <div class="collapse select-option-f list-group position-absolute top-100 text-center" style="width: 127px;">
+        <a href="#" class="list-group-item">한국어</a>
+        <a href="#" class="list-group-item">English</a>
+      </div>        
+    </div>
+    <p class="region">넷플릭스 대한민국</p>
+    <div class="address lh-sm">
+      <address>
+        넷플릭스서비시스코리아 유한회사 통신판매업신고번호: 2018-서울종로-0426호 전화번호: 00-308-321-0161 (수신자 부담)<br> 
+        대표: 레지널드 숀 톰프슨<br>
+        이메일 주소: korea@netflix.com<br>
+        주소: 대한민국 서울특별시 종로구 우정국로 26, 센트로폴리스 A동 20층 우편번호 03161<br>
+        사업자등록번호: 165-87-00119<br>
+        클라우드 호스팅: Amazon Web Services Inc.
+      </address>
+      <a href="#">공정거래위원회 웹사이트</a>
+    </div>
+
+    <p class="veri my-5">이 페이지는 Google reCAPTCHA의 보호를 받아 사용자가 로봇이 아님을 확인합니다.</p>
+
+  </footer>
+
+  <script>
+    const swiper = new Swiper('.swiper', {      
+      // loop: true,
+      slidesPerView: 'auto',
+      navigation: {
+        nextEl: '.swiper-button-next',
+        prevEl: '.swiper-button-prev',
+      },
+    });
+  </script>
+</body>
+</html>
